@@ -1,0 +1,23 @@
+```gitignore
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+.venv/
+venv/
+
+# Environment / secrets
+.env
+
+# Local vector DB (if you recreate it)
+chroma_db_algebra/
+*.sqlite3
+
+# IDE files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db

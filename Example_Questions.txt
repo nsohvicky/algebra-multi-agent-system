@@ -1,0 +1,13 @@
+Explain the quadratic formula and when to use it.
+
+How do I find the equation of a line given two points?
+
+What is the slope-intercept form of a line and what do m and b represent in the equation y = mx + b?
+
+Write the distance formula between two points (x1, y1) and (x2, y2) and explain what each part means.
+
+What is the algebraic identity for (a + b)^2 and how is it expanded?
+
+What is the difference of squares formula and when can we use it to factor an expression?
+
+List the basic exponent rules for multiplying and dividing powers with the same base, and for a power raised to another power.
